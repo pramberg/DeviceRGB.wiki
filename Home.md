@@ -1,1 +1,9 @@
 Welcome to the DeviceRGB wiki!
+
+## Introduction
+1. Installation
+2. [Getting Started](https://github.com/pramberg/DeviceRGB/wiki/Getting-Started)
+3. Layers
+
+## Advanced
+1. Adding new devices
