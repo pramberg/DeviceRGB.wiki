@@ -4,7 +4,7 @@
 1. Right click in the Content Browser, and look for the `DeviceRGB` submenu
 2. Click on the `DeviceRGB Material`
     * This creates a new normal material, but with the correct properties to be used with DeviceRGB
-3. The material is now ready for use with DeviceRGB; use it like a normal post process material!
+3. Rename it with a good name, and then it's ready for use with DeviceRGB; just use it like a normal post process material!
 
 ## Using the material
 Since DeviceRGB is active in the editor even when not playing, it's very easy to get going. All you need to do is call one function. In this case, we will do it in the Level Blueprint, but you can do it anywhere!
