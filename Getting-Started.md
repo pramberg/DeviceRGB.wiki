@@ -1,11 +1,10 @@
 **Make sure you have followed the installation instructions first**
 
 ## Creating a DeviceRGB material
-1. Create a new material
-2. Open it
-3. Set its `Material Domain` to `Post Process`
-4. If you want to support opacity, search for `Output Alpha` and enable that checkbox
-5. The material is now ready for use with DeviceRGB; use it like any other post process material!
+1. Right click in the Content Browser, and look for the `DeviceRGB` submenu
+2. Click on the `DeviceRGB Material`
+    * This creates a new normal material, but with the correct properties to be used with DeviceRGB
+3. The material is now ready for use with DeviceRGB; use it like a normal post process material!
 
 ## Using the material
 Since DeviceRGB is active in the editor even when not playing, it's very easy to get going. All you need to do is call one function. In this case, we will do it in the Level Blueprint, but you can do it anywhere!
@@ -18,3 +17,8 @@ Since DeviceRGB is active in the editor even when not playing, it's very easy to
 4. Now use that node to search for `Set Material`
 5. Connect the execute pin from BeginPlay, and set your previously created material as the material input, and you should be all set!
 6. Press play, and you should see the result from your material on your device(s)
+
+## For the curious
+A DeviceRGB material is just a normal material with two properties changed:
+* `Material Domain` - which should be set to `Post Process`
+* `Output Alpha` - which should be set to true
