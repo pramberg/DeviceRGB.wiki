@@ -1,4 +1,4 @@
-**Make sure you have followed the installation instructions first**
+**Make sure you have followed the [installation](https://github.com/pramberg/DeviceRGB/wiki/Installation) instructions first**
 
 ## Creating a DeviceRGB material
 1. Right click in the Content Browser, and look for the `DeviceRGB` submenu
@@ -14,9 +14,10 @@ Since DeviceRGB is active in the editor even when not playing, it's very easy to
 3. Search for `DeviceRGB`
     * The top result should be what you want- `Get DeviceRGB Subsystem`
     * *Note that the DeviceRGB subsystem is your go to for all things related to this plugin*
-4. Now use that node to search for `Set Material`
-5. Connect the execute pin from BeginPlay, and set your previously created material as the material input, and you should be all set!
-6. Press play, and you should see the result from your material on your device(s)
+4. Now use that node to search for `Add Layer`
+5. Connect the execute pin from BeginPlay to the `Add Layer` node
+6. Break the `InInfo` struct, and add your previously created material to the `Graphic` property
+7. Press play, and you should see the result from your material on your device(s)
 
 ## For the curious
 A DeviceRGB material is just a normal material with two properties changed:
